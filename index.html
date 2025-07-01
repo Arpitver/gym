@@ -1,0 +1,89 @@
+// === IronBull Gym - Full Output & Features Page ===
+
+<html>
+<head>
+  <title>IronBull Gym</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f4f4f4; color: #333; }
+    h1, h2, h3 { color: #ba000d; }
+    .section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    img { height: 150px; margin-right: 10px; border-radius: 8px; }
+    ul { list-style-type: none; padding-left: 0; }
+    li { padding: 5px 0; }
+  </style>
+</head>
+<body>
+
+  <div class="section">
+    <h1>🏋️‍♂️ IronBull Gym – Official Website</h1>
+    <p><strong>📍 Location:</strong> Jankipuram, Lucknow near Gudamba Thana</p>
+    <p><strong>🕒 Timings:</strong></p>
+    <ul>
+      <li>Morning: 5 AM – 11 AM</li>
+      <li>Evening: 5 PM – 10 PM</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🖼️ Gym Photos</h2>
+    <img src="/images/gym1.jpg" alt="Gym1" />
+    <img src="/images/gym2.jpg" alt="Gym2" />
+    <img src="/images/gym3.jpg" alt="Gym3" />
+  </div>
+
+  <div class="section">
+    <h2>🔐 User Registration</h2>
+    <p><strong>Route:</strong> /register</p>
+    <p><strong>Form:</strong></p>
+    <ul>
+      <li>📄 Name</li>
+      <li>📧 Email</li>
+      <li>🔑 Password</li>
+    </ul>
+    <p>✅ On submit: saves user to MongoDB and assigns them to "Morning" or "Evening" group based on current time.</p>
+  </div>
+
+  <div class="section">
+    <h2>🔐 User Login</h2>
+    <p><strong>Route:</strong> /login</p>
+    <p><strong>Form:</strong></p>
+    <ul>
+      <li>📧 Email</li>
+      <li>🔑 Password</li>
+    </ul>
+    <p>✅ Validates credentials and logs user in.</p>
+  </div>
+
+  <div class="section">
+    <h2>👥 View Members</h2>
+    <p><strong>Route:</strong> /members</p>
+    <ul>
+      <li>• Arpit Verma (Morning)</li>
+      <li>• Priya Sharma (Evening)</li>
+      <li>• John Doe (Morning)</li>
+    </ul>
+    <p>📡 Data fetched from: <code>GET /api/members</code></p>
+  </div>
+
+  <div class="section">
+    <h2>⚙️ Technology Stack</h2>
+    <ul>
+      <li>Frontend: React.js</li>
+      <li>Backend: Express.js</li>
+      <li>Database: MongoDB</li>
+      <li>Auth: bcrypt.js</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🧭 Routes Summary</h2>
+    <ul>
+      <li><strong>/</strong> – Home Page</li>
+      <li><strong>/register</strong> – Register</li>
+      <li><strong>/login</strong> – Login</li>
+      <li><strong>/members</strong> – Member List</li>
+    </ul>
+  </div>
+
+</body>
+</html>
